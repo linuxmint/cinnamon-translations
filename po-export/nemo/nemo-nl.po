@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-30 12:37+0000\n"
-"PO-Revision-Date: 2026-11-16 15:02+0000\n"
+"PO-Revision-Date: 2026-12-01 08:44+0000\n"
 "Last-Translator: Pjotr12345 <Unknown>\n"
 "Language-Team: Dutch <nl@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:54+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:44+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #. (itstool) path: mime-type/_comment
 #: data/nemo.xml.in:4
@@ -1599,7 +1599,7 @@ msgstr "Opslagmedium:"
 
 #: src/nemo-properties-window.c:3196
 msgid "Accessed:"
-msgstr "Benaderd:"
+msgstr "Gebruikt:"
 
 #: src/nemo-properties-window.c:3201
 msgid "Created:"
@@ -2132,7 +2132,7 @@ msgstr[0] ""
 "Het %'d gekozen element zal worden verplaatst wanneer u de opdracht Plakken "
 "geeft"
 msgstr[1] ""
-"De %'d gekozen elementen zullen worden verplaatst wanneer u de opdracht "
+"De %'d gekozen elementen%s zullen worden verplaatst wanneer u de opdracht "
 "Plakken geeft"
 
 #. translators: this is preceded with a string of form 'N selected items' (N more than 1)
@@ -2145,7 +2145,7 @@ msgstr[0] ""
 "Het %'d gekozen element zal worden gekopieerd wanneer u de opdracht Plakken "
 "geeft"
 msgstr[1] ""
-"De %'d gekozen elementen zullen worden gekopieerd wanneer u de opdracht "
+"De %'d gekozen elementen%s zullen worden gekopieerd wanneer u de opdracht "
 "Plakken geeft"
 
 #: src/nemo-view.c:7055
@@ -3785,11 +3785,11 @@ msgstr "Gemaakt - Tijd"
 
 #: libnemo-private/nemo-column-utilities.c:104
 msgid "Date Accessed"
-msgstr "Datum benaderd"
+msgstr "Datum gebruikt"
 
 #: libnemo-private/nemo-column-utilities.c:105
 msgid "The date the file was accessed."
-msgstr "De datum waarop het bestand benaderd werd."
+msgstr "De datum waarop het bestand werd gebruikt."
 
 #: libnemo-private/nemo-column-utilities.c:112
 msgid "Owner"
@@ -4191,7 +4191,7 @@ msgstr "Grootte: %s"
 #: libnemo-private/nemo-file.c:8368
 #, c-format
 msgid "Accessed: %s"
-msgstr "Benaderd: %s"
+msgstr "Gebruikt: %s"
 
 #: libnemo-private/nemo-file.c:8376
 #, c-format
@@ -4425,7 +4425,7 @@ msgstr "Koppeling %'d naar %s"
 #. localizers: tag used to detect the first copy of a file
 #: libnemo-private/nemo-file-operations.c:467
 msgid " (copy)"
-msgstr " (exemplaar)"
+msgstr " (kopie)"
 
 #. localizers: tag used to detect the second copy of a file
 #: libnemo-private/nemo-file-operations.c:469
@@ -4462,7 +4462,7 @@ msgstr "de exemplaar)"
 #: libnemo-private/nemo-file-operations.c:500
 #, c-format
 msgid "%s (copy)%s"
-msgstr "%s (exemplaar)%s"
+msgstr "%s (kopie)%s"
 
 #. localizers: appended to second file copy
 #: libnemo-private/nemo-file-operations.c:502
@@ -6158,7 +6158,7 @@ msgstr "Op wijzigingsdatum"
 
 #: gresources/nemo-file-management-properties.glade:201
 msgid "By Access Date"
-msgstr "Op benaderingsdatum"
+msgstr "Op gebruiksdatum"
 
 #: gresources/nemo-file-management-properties.glade:204
 msgid "By Trashed Date"
@@ -6538,7 +6538,7 @@ msgstr "Vermeld apparaten en netwerklocaties in het menu"
 
 #: gresources/nemo-file-management-properties.glade:2340
 msgid "Display"
-msgstr "Weergave"
+msgstr "Getoonde informatie"
 
 #: gresources/nemo-file-management-properties.glade:2370
 msgid "<b>List Columns</b>"
@@ -6599,9 +6599,10 @@ msgid ""
 "their size.\n"
 "    Select additional information to display in the tooltip:</i>"
 msgstr ""
-"<i>Standaard toont een zweeftip voor een map het aantal elementen erin en "
-"bestanden\n"
-"tonen hun grootte.  Kies extra informatie om in de zweeftip te tonen:</i>"
+"<i>Standaard toont een zweeftip bij een map het aantal elementen erin en "
+"bij\n"
+"een bestand diens grootte.  Kies extra informatie om in de zweeftip te "
+"tonen:</i>"
 
 #. Preferences - optional display for tooltips, *not* related to list view columns.
 #: gresources/nemo-file-management-properties.glade:2809
@@ -6621,7 +6622,7 @@ msgstr "Aanmaakdatum"
 #. Preferences - optional display for tooltips, *not* related to list view columns.
 #: gresources/nemo-file-management-properties.glade:2855
 msgid "Accessed date"
-msgstr "Benaderingsdatum"
+msgstr "Gebruiksdatum"
 
 #: gresources/nemo-file-management-properties.glade:2871
 msgid "File or folder location"
@@ -6798,7 +6799,7 @@ msgstr "Sneltoetsen"
 #: gresources/nemo-shortcuts.ui:96
 msgctxt "shortcut window"
 msgid "Opening"
-msgstr "Openen..."
+msgstr "Openen"
 
 #: gresources/nemo-shortcuts.ui:100
 msgctxt "shortcut window"
@@ -6969,7 +6970,7 @@ msgstr "Compacte weergave"
 #: gresources/nemo-shortcuts.ui:345
 msgctxt "shortcut window"
 msgid "Editing"
-msgstr "Bewerken..."
+msgstr "Bewerken"
 
 #: gresources/nemo-shortcuts.ui:349
 msgctxt "shortcut window"

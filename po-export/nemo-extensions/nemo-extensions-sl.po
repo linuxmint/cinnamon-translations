@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-04-13 14:16+0100\n"
-"PO-Revision-Date: 2026-07-18 16:52+0000\n"
+"PO-Revision-Date: 2026-11-28 14:34+0000\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
 "n%100==4 ? 3 : 0);\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:59+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:48+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: nemo-dropbox/src/nemo-dropbox.c:463
 msgid "Allows managing of Dropbox web service from the context menu"
@@ -1097,7 +1097,7 @@ msgstr "Ključ"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:248
 msgid "Use passphrase (symmetric) encryption"
-msgstr ""
+msgstr "Uporabi šifriranje s šifrirnim geslom (simetrično)"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:258
 msgid "Sign as:"
@@ -1114,7 +1114,7 @@ msgstr "V redu"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:330
 msgid "Select a key to sign as:"
-msgstr ""
+msgstr "Izberite ključ za podpis:"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:389
 msgid "Encrypt Multiple Files"
@@ -1195,13 +1195,16 @@ msgstr "file-roller ni nameščen"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:563
 msgid "No public keys found"
-msgstr ""
+msgstr "Javnih ključev ni možno najti"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:565
 msgid ""
 "There are no public keys available for encryption.\n"
 "Would you like to encrypt using a passphrase (symmetric encryption) instead?"
 msgstr ""
+"Za šifriranje javni ključi niso na voljo.\n"
+"Ali želite namesto tega šifrirati s pomočjo šifrirnega gesla (simetrično "
+"šifriranje)?"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:569
 msgid "Use Passphrase"
@@ -1228,13 +1231,15 @@ msgstr "Šifriranje je spodletelo"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:661
 msgid "No signing keys"
-msgstr ""
+msgstr "Ni podpisnih ključev"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:662
 msgid ""
 "No secret keys suitable for signing are available.\n"
 "Please create or import a key pair first."
 msgstr ""
+"Na voljo ni skrivnih ključev, primernih za podpisovanje.\n"
+"Najprej ustvarite ali uvozite par ključev."
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:686
 #, python-format
@@ -1290,7 +1295,7 @@ msgstr "Preverjanje"
 #: nemo-seahorse/tool/nemo-seahorse-tool:819
 #, python-format
 msgid "No valid signatures found in '%s'"
-msgstr ""
+msgstr "V '%s' ni veljavnih podpisov"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:823
 #: nemo-seahorse/tool/nemo-seahorse-tool:826
@@ -1300,12 +1305,12 @@ msgstr "Ni možno preveriti \"%s\": %s"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:830
 msgid "Verification failed"
-msgstr ""
+msgstr "Overitev je spodletela"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:865
 #, python-format
 msgid "Couldn't import keys from '%s': %s"
-msgstr ""
+msgstr "Ključev iz '%s' ni možno uvoziti: %s"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:873
 #: nemo-seahorse/tool/nemo-seahorse-tool:892
@@ -1314,7 +1319,7 @@ msgstr "Uvoz ni uspel"
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:874
 msgid "Remote key files cannot be imported directly."
-msgstr ""
+msgstr "Oddaljenih datotek ključev ni možno neposredno uvoziti."
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:877
 msgid "Importing"
@@ -1354,7 +1359,7 @@ msgstr "Preklican podpis"
 #: nemo-seahorse/tool/nemo-seahorse-tool:925
 #, python-format
 msgid "Signed by %s."
-msgstr ""
+msgstr "Podpisal/a %s."
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:907
 msgid "Invalid Signature"
@@ -1393,12 +1398,12 @@ msgstr "Veljaven podpis"
 #: nemo-seahorse/tool/nemo-seahorse-tool:928
 #, python-format
 msgid "Signed by %s (untrusted)."
-msgstr ""
+msgstr "Podpisal/a %s (ni zaupanja vredno)."
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:933
 #, python-format
 msgid "Signed by %s (key not certified)."
-msgstr ""
+msgstr "Podpisal/a %s (ključ ni preverjen)."
 
 #: nemo-seahorse/tool/nemo-seahorse-tool:942
 msgid "python3-gpg not installed"
@@ -1407,6 +1412,7 @@ msgstr "python3-gpg ni nameščen"
 #: nemo-seahorse/tool/nemo-seahorse-tool:943
 msgid "The python3-gpg package is required to encrypt or sign files."
 msgstr ""
+"Paket python3-gpg je zahtevan za šifriranje ali podpisovanje datotek."
 
 #: nemo-terminal/src/nemo-terminal-prefs.py:44
 msgid "Nemo-Terminal Preferences"
@@ -1535,7 +1541,7 @@ msgstr "Preveri veljavnost podpisa"
 #: generate_desktop_files:49
 #: nemo-seahorse/data/nemo-seahorse-verify.nemo_action:4
 msgid "Verify the signature of the selected file"
-msgstr ""
+msgstr "Preveri podpis izbrane datoteke"
 
 #: generate_desktop_files:58
 #: nemo-seahorse/data/nemo-seahorse-import.nemo_action:3
